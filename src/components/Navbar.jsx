@@ -33,18 +33,16 @@ export default function Navbar({ isDark, toggleTheme }) {
   ];
 
   return (
-    <header className="sticky top-0 z-30 w-full border-b border-amber-200/80 bg-gradient-to-r from-amber-50/90 via-orange-50/85 to-teal-50/90 backdrop-blur-md transition-colors duration-300 dark:border-emerald-500/20 dark:bg-gradient-to-r dark:from-[#181a1f]/95 dark:via-[#1e2028]/95 dark:to-[#162220]/95">
+    <header className="sticky top-0 z-30 w-full border-b border-amber-200 bg-amber-50 transition-colors duration-300 dark:border-zinc-800 dark:bg-[#181a1f]">
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 md:px-12">
         {/* Marca / Nombre */}
         <Link
           to="/"
           className="group flex items-center gap-2 text-xl tracking-tight transition-transform duration-300 hover:scale-[1.02]"
         >
-          <span className="h-2.5 w-2.5 rounded-full bg-orange-500 shadow-sm transition-transform duration-300 group-hover:scale-125 dark:bg-[#64f4ac] dark:shadow-[0_0_10px_rgba(100,244,172,0.7)]" />
-          <span className="bg-gradient-to-r from-indigo-950 via-orange-600 to-teal-700 bg-clip-text font-bold text-transparent dark:from-white dark:via-[#64f4ac] dark:to-sky-400">
-            John
-          </span>{' '}
-          <span className="font-light text-indigo-800/80 transition-colors group-hover:text-orange-600 dark:text-zinc-300 dark:group-hover:text-[#64f4ac]">
+          <span className="h-2.5 w-2.5 rounded-full bg-orange-500 transition-transform duration-300 group-hover:scale-125 dark:bg-[#64f4ac]" />
+          <span className="font-bold text-indigo-950 dark:text-white">John</span>{' '}
+          <span className="font-light text-orange-600 transition-colors group-hover:text-teal-700 dark:text-[#64f4ac]">
             Illimani
           </span>
         </Link>
@@ -70,7 +68,7 @@ export default function Navbar({ isDark, toggleTheme }) {
                       {isActive ? `< ${item.name} >` : item.name}
                     </span>
                     <span
-                      className={`absolute bottom-0 left-0 h-0.5 rounded-full bg-gradient-to-r from-orange-500 to-teal-500 transition-all duration-300 dark:from-[#64f4ac] dark:to-sky-400 ${
+                      className={`absolute bottom-0 left-0 h-0.5 rounded-full bg-orange-500 transition-all duration-300 dark:bg-[#64f4ac] ${
                         isActive ? 'w-full opacity-100' : 'w-0 opacity-0 group-hover:w-full group-hover:opacity-100'
                       }`}
                     />
@@ -83,16 +81,32 @@ export default function Navbar({ isDark, toggleTheme }) {
 
         {/* Redes, tema y contacto (Desktop) */}
         <div className="hidden items-center gap-3.5 text-xs md:flex">
-         
+          <a
+            href="https://github.com/John-Illimani"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="GitHub"
+            className="flex h-10 w-10 items-center justify-center rounded-full border border-amber-300 bg-white text-indigo-950 shadow-xs transition-all duration-300 hover:-translate-y-0.5 hover:border-orange-500 hover:bg-orange-500 hover:text-white dark:border-zinc-700 dark:bg-[#24262e] dark:text-zinc-200 dark:hover:border-[#64f4ac] dark:hover:bg-[#64f4ac] dark:hover:text-[#181a1f]"
+          >
+            <GithubIcon className="h-4 w-4" />
+          </a>
 
-          
+          <a
+            href="https://www.linkedin.com/in/john-illimani-6924a5301?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="LinkedIn"
+            className="flex h-10 w-10 items-center justify-center rounded-full border border-amber-300 bg-white text-blue-700 shadow-xs transition-all duration-300 hover:-translate-y-0.5 hover:border-blue-600 hover:bg-blue-600 hover:text-white dark:border-zinc-700 dark:bg-[#24262e] dark:text-sky-400 dark:hover:border-sky-400 dark:hover:bg-sky-400 dark:hover:text-[#181a1f]"
+          >
+            <LinkedinIcon className="h-4 w-4" />
+          </a>
 
           {/* Botón Toggle Modo Claro / Oscuro */}
           <button
             type="button"
             onClick={toggleTheme}
             aria-label="Cambiar tema claro u oscuro"
-            className="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-amber-300/90 bg-gradient-to-tr from-amber-200 to-orange-100 text-orange-700 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:rotate-12 hover:scale-105 hover:from-orange-500 hover:to-amber-500 hover:text-white dark:border-emerald-500/30 dark:bg-gradient-to-tr dark:from-[#242830] dark:to-[#1d2b2a] dark:text-[#64f4ac] dark:hover:border-[#64f4ac] dark:hover:text-amber-300"
+            className="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-amber-300 bg-amber-100 text-orange-700 shadow-xs transition-all duration-300 hover:-translate-y-0.5 hover:rotate-12 hover:scale-105 hover:bg-orange-500 hover:text-white dark:border-zinc-700 dark:bg-[#24262e] dark:text-[#64f4ac] dark:hover:border-[#64f4ac]"
           >
             {isDark ? (
               <Sun className="h-4 w-4 transition-transform duration-300" />
@@ -105,7 +119,7 @@ export default function Navbar({ isDark, toggleTheme }) {
           <Link
             to="/contacts"
             aria-label="Ir a contacto"
-            className="flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-tr from-orange-500 to-teal-500 text-white shadow-md transition-all duration-300 hover:-translate-y-0.5 hover:scale-105 hover:shadow-lg dark:from-[#64f4ac] dark:to-sky-400 dark:text-[#181a1f]"
+            className="flex h-10 w-10 items-center justify-center rounded-full bg-orange-500 text-white shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:scale-105 hover:bg-orange-600 dark:bg-[#64f4ac] dark:text-[#181a1f] dark:hover:bg-[#4ee39a]"
           >
             <Mail className="h-4 w-4" />
           </Link>
@@ -117,7 +131,7 @@ export default function Navbar({ isDark, toggleTheme }) {
             type="button"
             onClick={toggleTheme}
             aria-label="Cambiar tema"
-            className="flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border border-amber-300 bg-amber-100 text-orange-700 shadow-xs transition-all duration-300 active:scale-95 dark:border-emerald-500/30 dark:bg-[#242830] dark:text-[#64f4ac]"
+            className="flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border border-amber-300 bg-amber-100 text-orange-700 shadow-xs transition-all duration-300 active:scale-95 dark:border-zinc-700 dark:bg-[#24262e] dark:text-[#64f4ac]"
           >
             {isDark ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
           </button>
@@ -125,7 +139,7 @@ export default function Navbar({ isDark, toggleTheme }) {
             type="button"
             onClick={() => setMenuOpen(!menuOpen)}
             aria-label="Abrir menú"
-            className="flex h-9 w-9 cursor-pointer items-center justify-center rounded-lg border border-amber-300/80 bg-white/80 text-indigo-950 transition-all duration-300 active:scale-95 dark:border-zinc-700 dark:bg-[#24262e] dark:text-white"
+            className="flex h-9 w-9 cursor-pointer items-center justify-center rounded-lg border border-amber-300 bg-white text-indigo-950 transition-all duration-300 active:scale-95 dark:border-zinc-700 dark:bg-[#24262e] dark:text-white"
           >
             {menuOpen ? (
               <X className="h-5 w-5 text-orange-600 dark:text-[#64f4ac]" />
@@ -136,14 +150,14 @@ export default function Navbar({ isDark, toggleTheme }) {
         </div>
       </nav>
 
-      {/* Menú desplegable móvil con animación suave */}
+      {/* Menú desplegable móvil con fondo sólido y animación suave */}
       <div
         className={`overflow-hidden transition-all duration-300 ease-out md:hidden ${
           menuOpen ? 'max-h-96 opacity-100 pb-4' : 'max-h-0 opacity-0 pointer-events-none'
         }`}
       >
-        <div className="mx-6 rounded-2xl border border-amber-200 bg-gradient-to-br from-white via-amber-50/90 to-teal-50/80 p-5 shadow-xl backdrop-blur dark:border-emerald-500/20 dark:bg-gradient-to-br dark:from-[#22242c]/95 dark:to-[#1a2423]/95">
-          <ul className="flex flex-col gap-3.5 text-sm">
+        <div className="mx-6 rounded-2xl border-2 border-amber-300 bg-white p-5 shadow-xl transition-transform duration-300 dark:border-emerald-500/40 dark:bg-[#1f2128]">
+          <ul className="flex flex-col gap-2.5 text-sm">
             {navItems.map((item) => (
               <li key={item.path}>
                 <NavLink
@@ -151,28 +165,28 @@ export default function Navbar({ isDark, toggleTheme }) {
                   end={item.path === '/'}
                   onClick={() => setMenuOpen(false)}
                   className={({ isActive }) =>
-                    `flex items-center justify-between rounded-xl px-3 py-2 transition-all duration-200 ${
+                    `flex items-center justify-between rounded-xl px-3.5 py-2.5 transition-all duration-200 ${
                       isActive
-                        ? 'bg-orange-500/15 font-bold text-orange-600 dark:bg-[#64f4ac]/15 dark:text-[#64f4ac]'
-                        : 'font-medium text-indigo-950 hover:bg-amber-200/50 hover:text-orange-600 dark:text-zinc-300 dark:hover:bg-zinc-800/70 dark:hover:text-[#64f4ac]'
+                        ? 'bg-orange-500 font-bold text-white shadow-xs dark:bg-[#64f4ac] dark:text-[#181a1f]'
+                        : 'font-semibold text-indigo-950 hover:translate-x-1 hover:bg-amber-100 hover:text-orange-600 dark:text-zinc-200 dark:hover:bg-[#2a2d37] dark:hover:text-[#64f4ac]'
                     }`
                   }
                 >
                   <span>{item.name}</span>
-                  <span className="text-xs opacity-70">→</span>
+                  <span className="text-xs">→</span>
                 </NavLink>
               </li>
             ))}
           </ul>
 
-          <div className="mt-4 flex items-center justify-between border-t border-amber-200/80 pt-4 dark:border-zinc-800">
+          <div className="mt-4 flex items-center justify-between border-t border-amber-200 pt-4 dark:border-zinc-800">
             <div className="flex items-center gap-2.5">
               <a
                 href="https://github.com/John-Illimani"
                 target="_blank"
                 rel="noreferrer"
                 aria-label="GitHub"
-                className="flex h-9 w-9 items-center justify-center rounded-full border border-amber-300 bg-white text-indigo-950 transition hover:bg-orange-500 hover:text-white dark:border-zinc-700 dark:bg-[#2a2c36] dark:text-zinc-200 dark:hover:bg-[#64f4ac] dark:hover:text-[#181a1f]"
+                className="flex h-9 w-9 items-center justify-center rounded-full border border-amber-300 bg-amber-50 text-indigo-950 transition-transform duration-200 hover:scale-105 hover:bg-orange-500 hover:text-white dark:border-zinc-700 dark:bg-[#2a2d37] dark:text-zinc-200 dark:hover:bg-[#64f4ac] dark:hover:text-[#181a1f]"
               >
                 <GithubIcon className="h-4 w-4" />
               </a>
@@ -181,7 +195,7 @@ export default function Navbar({ isDark, toggleTheme }) {
                 target="_blank"
                 rel="noreferrer"
                 aria-label="LinkedIn"
-                className="flex h-9 w-9 items-center justify-center rounded-full border border-amber-300 bg-white text-blue-700 transition hover:bg-blue-600 hover:text-white dark:border-zinc-700 dark:bg-[#2a2c36] dark:text-sky-400 dark:hover:bg-sky-400 dark:hover:text-[#181a1f]"
+                className="flex h-9 w-9 items-center justify-center rounded-full border border-amber-300 bg-amber-50 text-blue-700 transition-transform duration-200 hover:scale-105 hover:bg-blue-600 hover:text-white dark:border-zinc-700 dark:bg-[#2a2d37] dark:text-sky-400 dark:hover:bg-sky-400 dark:hover:text-[#181a1f]"
               >
                 <LinkedinIcon className="h-4 w-4" />
               </a>
@@ -190,7 +204,7 @@ export default function Navbar({ isDark, toggleTheme }) {
             <Link
               to="/contacts"
               onClick={() => setMenuOpen(false)}
-              className="inline-flex items-center gap-1.5 rounded-xl bg-gradient-to-r from-orange-500 to-teal-500 px-3.5 py-2 text-xs font-bold text-white shadow-sm transition hover:opacity-95 dark:from-[#64f4ac] dark:to-sky-400 dark:text-[#181a1f]"
+              className="inline-flex items-center gap-1.5 rounded-xl bg-orange-500 px-3.5 py-2 text-xs font-bold text-white shadow-xs transition-transform duration-200 hover:scale-105 hover:bg-orange-600 dark:bg-[#64f4ac] dark:text-[#181a1f] dark:hover:bg-[#4ee39a]"
             >
               <Mail className="h-3.5 w-3.5" />
               <span>Escribir</span>
