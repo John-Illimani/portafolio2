@@ -95,7 +95,7 @@ function TechLogo({ name }) {
       );
     case 'GitHub':
       return (
-        <svg viewBox="0 0 24 24" className="h-7 w-7 shrink-0 fill-current text-slate-800 dark:text-zinc-200" aria-hidden="true">
+        <svg viewBox="0 0 24 24" className="h-7 w-7 shrink-0 fill-current text-[#0B2545] dark:text-zinc-200" aria-hidden="true">
           <path
             fillRule="evenodd"
             clipRule="evenodd"
@@ -106,10 +106,10 @@ function TechLogo({ name }) {
     case 'CLI / Terminal':
       return (
         <svg viewBox="0 0 24 24" className="h-7 w-7 shrink-0 rounded" aria-hidden="true">
-          <rect width="24" height="24" rx="4" fill="#18181B" />
+          <rect width="24" height="24" rx="4" fill="#0B2545" />
           <path
             fill="none"
-            stroke="#64F4AC"
+            stroke="#FB923C"
             strokeWidth="2.2"
             strokeLinecap="round"
             strokeLinejoin="round"
@@ -168,29 +168,29 @@ const HABILIDADES = [
 export default function Habilidades() {
   return (
     <section className="py-16">
-      <span className="rounded bg-orange-500 px-3 py-1 text-xs font-bold text-white shadow-sm dark:bg-[#64f4ac] dark:text-slate-950 dark:shadow-none">
+      <span className="rounded bg-[#C2410C] px-3 py-1 text-xs font-bold text-white shadow-sm dark:bg-[#64f4ac] dark:text-slate-950 dark:shadow-none">
         Habilidades
       </span>
-      <h2 className="mt-5 text-3xl font-normal text-indigo-950 dark:text-white">
-        Stack 
+      <h2 className="mt-5 text-3xl font-normal text-[#0B2545] dark:text-white">
+        Stack
       </h2>
 
       {/* Contenedor principal: Tecnologías y metodologías */}
-      <div className="mt-8 overflow-hidden rounded-2xl border border-amber-200/90 bg-gradient-to-br from-amber-50/90 via-white to-teal-50/70 shadow-sm dark:border-zinc-800 dark:bg-none dark:bg-[#1e1f24]">
-        <div className="flex items-center justify-between border-b border-amber-200/80 bg-amber-100/60 px-5 py-3 text-xs dark:border-zinc-800 dark:bg-transparent">
+      <div className="mt-8 overflow-hidden rounded-2xl border border-[#C9D8EA] bg-[#F3F7FC] shadow-sm dark:border-zinc-800 dark:bg-[#1e1f24]">
+        <div className="flex items-center justify-between border-b border-[#C9D8EA] bg-[#E3ECF7] px-5 py-3 text-xs dark:border-zinc-800 dark:bg-transparent">
           <div className="flex items-center gap-2">
-            <span className="h-2.5 w-2.5 rounded-full bg-rose-500 dark:bg-rose-400" />
-            <span className="h-2.5 w-2.5 rounded-full bg-amber-500 dark:bg-amber-400" />
-            <span className="h-2.5 w-2.5 rounded-full bg-emerald-500 dark:bg-emerald-400" />
-            <span className="ml-2 font-mono text-indigo-900/75 dark:text-zinc-400">
+            <span className="h-2.5 w-2.5 rounded-full bg-[#F97316] dark:bg-rose-400" />
+            <span className="h-2.5 w-2.5 rounded-full bg-[#FDBA74] dark:bg-amber-400" />
+            <span className="h-2.5 w-2.5 rounded-full bg-[#2563EB] dark:bg-emerald-400" />
+            <span className="ml-2 font-mono text-[#44607F] dark:text-zinc-400">
               habilidades.js
             </span>
           </div>
         </div>
 
         <div className="p-5 font-mono text-xs sm:text-sm">
-          <p className="text-slate-600 dark:text-zinc-400">
-            <span className="font-semibold text-teal-700 dark:text-[#64f4ac]">const</span> habilidades = {'{'}
+          <p className="text-[#44607F] dark:text-zinc-400">
+            <span className="font-semibold text-[#1D4ED8] dark:text-[#64f4ac]">const</span> habilidades = {'{'}
           </p>
 
           <div className="my-4 grid grid-cols-1 gap-3 pl-3 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 sm:pl-6">
@@ -199,18 +199,18 @@ export default function Habilidades() {
               return (
                 <div
                   key={skill.name}
-                  className="flex items-center gap-3 rounded-xl border border-amber-200/80 bg-white/95 px-3.5 py-3 shadow-xs transition hover:-translate-y-0.5 hover:border-orange-400 dark:border-zinc-800 dark:bg-[#25262b] dark:shadow-none dark:hover:border-zinc-700"
+                  className="flex items-center gap-3 rounded-xl border border-[#C9D8EA] bg-white px-3.5 py-3 shadow-xs transition hover:-translate-y-0.5 hover:border-[#F97316] dark:border-zinc-800 dark:bg-[#25262b] dark:shadow-none dark:hover:border-zinc-700"
                 >
                   <TechLogo name={skill.name} />
                   <div className="min-w-0">
-                    <p className="truncate font-bold text-indigo-950 dark:text-white">
+                    <p className="truncate font-bold text-[#0B2545] dark:text-white">
                       {skill.name}
                     </p>
                     <p
                       className={`text-xs font-medium ${
                         isBasic
-                          ? 'text-orange-600 dark:text-amber-300'
-                          : 'text-teal-700 dark:text-[#64f4ac]'
+                          ? 'text-[#C2410C] dark:text-amber-300'
+                          : 'text-[#1D4ED8] dark:text-[#64f4ac]'
                       }`}
                     >
                       {skill.level}
@@ -222,63 +222,63 @@ export default function Habilidades() {
           </div>
 
           <div className="mt-4 pl-3 text-xs sm:pl-6 sm:text-sm">
-            <p className="text-slate-800 dark:text-zinc-200">
-              <span className="font-semibold text-indigo-700 dark:text-sky-400">metodologias</span>:{' '}
-              <span className="text-slate-600 dark:text-zinc-400">[</span>
-              <span className="font-medium text-orange-600 dark:text-amber-300">&apos;Kanban&apos;</span>
-              <span className="text-slate-600 dark:text-zinc-400">, </span>
-              <span className="font-medium text-orange-600 dark:text-amber-300">&apos;Scrum&apos;</span>
-              <span className="text-slate-600 dark:text-zinc-400">]</span>
+            <p className="text-[#0B2545] dark:text-zinc-200">
+              <span className="font-semibold text-[#1D4ED8] dark:text-sky-400">metodologias</span>:{' '}
+              <span className="text-[#44607F] dark:text-zinc-400">[</span>
+              <span className="font-medium text-[#C2410C] dark:text-amber-300">&apos;Kanban&apos;</span>
+              <span className="text-[#44607F] dark:text-zinc-400">, </span>
+              <span className="font-medium text-[#C2410C] dark:text-amber-300">&apos;Scrum&apos;</span>
+              <span className="text-[#44607F] dark:text-zinc-400">]</span>
             </p>
           </div>
 
-          <p className="mt-3 text-slate-600 dark:text-zinc-400">{'};'}</p>
+          <p className="mt-3 text-[#44607F] dark:text-zinc-400">{'};'}</p>
         </div>
       </div>
 
       {/* Contenedor inferior separado: IA, Agentes y Vibe Coding */}
-      <div className="mt-6 overflow-hidden rounded-2xl border border-teal-200/90 bg-gradient-to-br from-teal-50/85 via-white to-amber-50/75 shadow-sm dark:border-zinc-800 dark:bg-none dark:bg-[#1e1f24]">
-        <div className="flex items-center justify-between border-b border-teal-200/80 bg-teal-100/60 px-5 py-3 text-xs dark:border-zinc-800 dark:bg-transparent">
+      <div className="mt-6 overflow-hidden rounded-2xl border border-[#FED7AA] bg-[#FFF7ED] shadow-sm dark:border-zinc-800 dark:bg-[#1e1f24]">
+        <div className="flex items-center justify-between border-b border-[#FED7AA] bg-[#FFEDD5] px-5 py-3 text-xs dark:border-zinc-800 dark:bg-transparent">
           <div className="flex items-center gap-2">
-            <span className="h-2.5 w-2.5 rounded-full bg-rose-500 dark:bg-rose-400" />
-            <span className="h-2.5 w-2.5 rounded-full bg-amber-500 dark:bg-amber-400" />
-            <span className="h-2.5 w-2.5 rounded-full bg-emerald-500 dark:bg-emerald-400" />
-            <span className="ml-2 font-mono text-indigo-900/75 dark:text-zinc-400">
+            <span className="h-2.5 w-2.5 rounded-full bg-[#F97316] dark:bg-rose-400" />
+            <span className="h-2.5 w-2.5 rounded-full bg-[#FDBA74] dark:bg-amber-400" />
+            <span className="h-2.5 w-2.5 rounded-full bg-[#2563EB] dark:bg-emerald-400" />
+            <span className="ml-2 font-mono text-[#44607F] dark:text-zinc-400">
               flujo-ia.js
             </span>
           </div>
-          <span className="rounded-md bg-orange-500/15 px-2.5 py-0.5 font-mono text-[11px] font-bold text-orange-700 dark:bg-[#64f4ac]/15 dark:font-semibold dark:text-[#64f4ac]">
+          <span className="rounded-md bg-[#F97316]/15 px-2.5 py-0.5 font-mono text-[11px] font-bold text-[#C2410C] dark:bg-[#64f4ac]/15 dark:font-semibold dark:text-[#64f4ac]">
             Vibe Coding
           </span>
         </div>
 
         <div className="p-5 font-mono text-xs sm:text-sm">
-          <p className="text-slate-600 dark:text-zinc-400">
-            <span className="font-semibold text-teal-700 dark:text-[#64f4ac]">const</span> flujoIA = {'{'}
+          <p className="text-[#44607F] dark:text-zinc-400">
+            <span className="font-semibold text-[#1D4ED8] dark:text-[#64f4ac]">const</span> flujoIA = {'{'}
           </p>
 
           <div className="my-3 space-y-2 pl-3 sm:pl-6">
-            <p className="text-slate-800 dark:text-zinc-200">
-              <span className="font-semibold text-indigo-700 dark:text-sky-400">modelos</span>:{' '}
-              <span className="text-slate-600 dark:text-zinc-400">[</span>
-              <span className="font-medium text-orange-600 dark:text-amber-300">&apos;Gemini&apos;</span>
-              <span className="text-slate-600 dark:text-zinc-400">, </span>
-              <span className="font-medium text-orange-600 dark:text-amber-300">&apos;DeepSeek&apos;</span>
-              <span className="text-slate-600 dark:text-zinc-400">],</span>
+            <p className="text-[#0B2545] dark:text-zinc-200">
+              <span className="font-semibold text-[#1D4ED8] dark:text-sky-400">modelos</span>:{' '}
+              <span className="text-[#44607F] dark:text-zinc-400">[</span>
+              <span className="font-medium text-[#C2410C] dark:text-amber-300">&apos;Gemini&apos;</span>
+              <span className="text-[#44607F] dark:text-zinc-400">, </span>
+              <span className="font-medium text-[#C2410C] dark:text-amber-300">&apos;DeepSeek&apos;</span>
+              <span className="text-[#44607F] dark:text-zinc-400">],</span>
             </p>
-            <p className="text-slate-800 dark:text-zinc-200">
-              <span className="font-semibold text-indigo-700 dark:text-sky-400">trabajoConAgentes</span>:{' '}
-              <span className="font-bold text-teal-700 dark:text-[#64f4ac]">true</span>,
+            <p className="text-[#0B2545] dark:text-zinc-200">
+              <span className="font-semibold text-[#1D4ED8] dark:text-sky-400">trabajoConAgentes</span>:{' '}
+              <span className="font-bold text-[#C2410C] dark:text-[#64f4ac]">true</span>,
             </p>
-            <p className="text-slate-800 dark:text-zinc-200">
-              <span className="font-semibold text-indigo-700 dark:text-sky-400">enfoque</span>:{' '}
-              <span className="font-medium text-orange-600 dark:text-amber-300">
+            <p className="text-[#0B2545] dark:text-zinc-200">
+              <span className="font-semibold text-[#1D4ED8] dark:text-sky-400">enfoque</span>:{' '}
+              <span className="font-medium text-[#C2410C] dark:text-amber-300">
                 &apos;Vibe coding ágil asistido por IA y agentes para prototipar, iterar y resolver código&apos;
               </span>
             </p>
           </div>
 
-          <p className="text-slate-600 dark:text-zinc-400">{'};'}</p>
+          <p className="text-[#44607F] dark:text-zinc-400">{'};'}</p>
         </div>
       </div>
     </section>

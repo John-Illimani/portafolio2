@@ -41,7 +41,7 @@ function ContactLogo({ kind }) {
       return (
         <svg
           viewBox="0 0 24 24"
-          className="h-7 w-7 shrink-0 fill-current text-indigo-950 dark:text-white"
+          className="h-7 w-7 shrink-0 fill-current text-[#0B2545] dark:text-white"
           aria-hidden="true"
         >
           <path
@@ -72,7 +72,7 @@ const CONTACTOS = [
     kind: 'whatsapp',
     name: 'WhatsApp',
     handle: '69993273',
-    badge: 'Directo',
+    badge: '',
     href: 'https://wa.me/59169993273',
     cta: 'Enviar mensaje',
     copyValue: '69993273',
@@ -82,7 +82,7 @@ const CONTACTOS = [
     kind: 'instagram',
     name: 'Instagram',
     handle: '@john_illimani_09',
-    badge: 'Social',
+    badge: '',
     href: 'https://www.instagram.com/john_illimani_09/',
     cta: 'Ver perfil',
   },
@@ -91,7 +91,7 @@ const CONTACTOS = [
     kind: 'facebook',
     name: 'Facebook',
     handle: 'John Illimani',
-    badge: 'Social',
+    badge: '',
     href: 'https://www.facebook.com/profile.php?id=61571093745611',
     cta: 'Visitar página',
   },
@@ -100,7 +100,7 @@ const CONTACTOS = [
     kind: 'github',
     name: 'GitHub',
     handle: 'John-Illimani',
-    badge: 'Código',
+    badge: '',
     href: 'https://github.com/John-Illimani',
     cta: 'Ver repositorios',
   },
@@ -109,7 +109,7 @@ const CONTACTOS = [
     kind: 'linkedin',
     name: 'LinkedIn',
     handle: 'john-illimani-6924a5301',
-    badge: 'Profesional',
+    badge: '',
     href: 'https://www.linkedin.com/in/john-illimani-6924a5301?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app',
     cta: 'Conectar',
   },
@@ -129,10 +129,10 @@ export default function Contactos() {
   };
 
   return (
-    <section className="mt-5 rounded-3xl bg-gradient-to-br from-amber-100/80 via-orange-50/55 to-teal-100/75 px-4 py-16 dark:bg-none dark:px-0 sm:px-6">
+    <section className="mt-5 rounded-3xl  px-4 py-16 dark:bg-transparent dark:px-0 sm:px-6">
       <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
         <div>
-          <span className="inline-block rounded bg-orange-500 px-3 py-1 text-xs font-bold text-white shadow-sm dark:bg-[#64f4ac] dark:text-[#1f2023] dark:shadow-none">
+          <span className="inline-block rounded bg-[#C2410C] px-3 py-1 text-xs font-bold text-white shadow-sm dark:bg-[#64f4ac] dark:text-[#1f2023] dark:shadow-none">
             Contactos
           </span>
         </div>
@@ -144,30 +144,28 @@ export default function Contactos() {
           return (
             <div
               key={item.id}
-              className="group flex flex-col justify-between rounded-2xl border border-amber-200/90 bg-white/95 p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-orange-500 dark:border-zinc-800 dark:bg-[#1e1f24] dark:hover:border-[#64f4ac]/50"
+              className="group flex flex-col justify-between rounded-2xl border border-[#C9D8EA] bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-[#F97316] dark:border-zinc-800 dark:bg-[#1e1f24] dark:hover:border-[#64f4ac]/50"
             >
               <div>
                 <div className="flex items-center justify-between gap-2">
                   <ContactLogo kind={item.kind} />
-                  <span className="rounded-md bg-amber-100 px-2.5 py-1 text-[11px] font-bold text-orange-700 dark:bg-[#27282d] dark:font-semibold dark:text-zinc-300">
-                    {item.badge}
-                  </span>
+                  
                 </div>
 
-                <h3 className="mt-4 text-base font-semibold text-indigo-950 dark:text-white">
+                <h3 className="mt-4 text-base font-semibold text-[#0B2545] dark:text-white">
                   {item.name}
                 </h3>
-                <p className="mt-1 truncate font-mono text-xs text-slate-600 dark:text-zinc-400">
+                <p className="mt-1 truncate font-mono text-xs text-[#44607F] dark:text-zinc-400">
                   {item.handle}
                 </p>
               </div>
 
-              <div className="mt-5 flex items-center justify-between gap-2 border-t border-amber-200/80 pt-4 text-xs font-semibold dark:border-zinc-800">
+              <div className="mt-5 flex items-center justify-between gap-2 border-t border-[#C9D8EA] pt-4 text-xs font-semibold dark:border-zinc-800">
                 <a
                   href={item.href}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center gap-1 font-bold text-orange-600 transition hover:opacity-80 dark:text-[#64f4ac]"
+                  className="inline-flex items-center gap-1 font-bold text-[#1D4ED8] transition hover:text-[#C2410C] dark:text-[#64f4ac] dark:hover:text-[#64f4ac] dark:hover:opacity-80"
                 >
                   <span>{item.cta}</span>
                   <span aria-hidden="true">↗</span>
@@ -177,7 +175,7 @@ export default function Contactos() {
                   <button
                     type="button"
                     onClick={() => handleCopy(item.id, item.copyValue)}
-                    className="rounded-lg border border-amber-300 bg-amber-50 px-2.5 py-1 font-mono text-[11px] font-semibold text-indigo-900 transition hover:border-orange-500 dark:border-zinc-700 dark:bg-[#25262b] dark:font-normal dark:text-zinc-300"
+                    className="rounded-lg border border-[#C9D8EA] bg-[#F3F7FC] px-2.5 py-1 font-mono text-[11px] font-semibold text-[#0B2545] transition hover:border-[#F97316] dark:border-zinc-700 dark:bg-[#25262b] dark:font-normal dark:text-zinc-300"
                   >
                     {isCopied ? 'Copiado' : 'Copiar'}
                   </button>

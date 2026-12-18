@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 
 export default function Home() {
   return (
-    <section className="mt-4 relative flex min-h-[calc(100vh-100px)] flex-col justify-between rounded-3xl bg-gradient-to-br from-amber-100/90 via-orange-50/70 to-emerald-100/80 px-5 py-10 shadow-sm dark:bg-none dark:px-0 dark:shadow-none md:py-16">
+    <section className="mt-4 relative flex min-h-[calc(100vh-100px)] flex-col justify-between rounded-3xl px-5 py-10 shadow-sm dark:bg-none dark:px-0 dark:shadow-none md:py-16">
       <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12">
         {/* Columna izquierda: Texto principal */}
         <div className="z-10 lg:col-span-7">
@@ -99,7 +99,7 @@ export default function Home() {
       {/* Métricas inferiores */}
       <div className="mt-14 flex flex-wrap items-center gap-12 pt-6">
         <div className="flex items-center gap-4">
-          <span className="text-4xl font-light text-orange-600 dark:text-white">10+</span>
+          <span className="text-4xl font-light text-orange-600 dark:text-white">6+</span>
           <span className="text-[11px] uppercase leading-tight tracking-wider text-slate-600 dark:text-zinc-500">
             Proyectos
             <br />
