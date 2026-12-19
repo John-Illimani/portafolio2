@@ -95,52 +95,66 @@ const PROYECTOS = [
     demoUrl: 'https://aveuno.github.io/slaider/',
     repoUrl: 'https://github.com/aveuno/slaider',
   },
-
-  // {
-  //   id: 'proyecto-6',
-  //   title: 'Nombre Proyecto 06',
-  //   badge: 'API / Backend',
-  //   image: '/proyecto6.jpg',
-  //   description:
-  //     'Espacio reservado para tu sexto proyecto. Describe aquí el propósito del servicio, base de datos o automatización.',
-  //   stack: {
-  //     front: '',
-  //     back: '',
-  //     bd: '',
-  //   },
-  //   demoUrl: '',
-  //   repoUrl: '',
-  // },
-  // {
-  //   id: 'proyecto-7',
-  //   title: 'Nombre Proyecto 07',
-  //   badge: 'Frontend',
-  //   image: '/proyecto7.jpg',
-  //   description:
-  //     'Espacio reservado para tu séptimo proyecto. Destaca el diseño responsive, accesibilidad o interacción del usuario.',
-  //   stack: {
-  //     front: '',
-  //     back: '',
-  //     bd: '',
-  //   },
-  //   demoUrl: '',
-  //   repoUrl: '',
-  // },
-  // {
-  //   id: 'proyecto-8',
-  //   title: 'Nombre Proyecto 08',
-  //   badge: 'Full-Stack',
-  //   image: '/proyecto8.jpg',
-  //   description:
-  //     'Espacio reservado para tu octavo proyecto. Completa el enlace de vista previa y repositorio cuando lo tengas listo.',
-  //   stack: {
-  //     front: '',
-  //     back: '',
-  //     bd: '',
-  //   },
-  //   demoUrl: '',
-  //   repoUrl: '',
-  // },
+  {
+    id: 'clips-5s',
+    title: 'Generador de Clips 5s',
+    badge: 'Vibe Coding • Python',
+    image: '/clips.jpg',
+    description:
+      'Genera clips de 5 segundos a partir de videos de 20 segundos. Al correr en el plan gratuito de Render tarda en iniciar y tiene poca RAM, por lo que los tiempos de respuesta pueden variar.',
+    stack: {
+      front: 'HTML / CSS',
+      back: 'Python',
+      bd: '—',
+    },
+    demoUrl: 'https://clips-0qdb.onrender.com/',
+    repoUrl: '',
+    notes: [
+      'Recorta clips de 5s desde videos de 20s.',
+      'Desplegado en Render gratuito (arranque en frío y RAM limitada).',
+      'Construido con enfoque vibe coding.',
+    ],
+  },
+  {
+    id: 'generador-imagenes-ia',
+    title: 'Generador de Imágenes IA',
+    badge: 'Vibe Coding • IA',
+    image: '/generador.jpg',
+    description:
+      'Generador de imágenes con inteligencia artificial conectado a la API de Cloudflare, con interfaz web ligera y flujo rápido para pruebas creativas.',
+    stack: {
+      front: 'HTML / CSS',
+      back: 'Python + Cloudflare API',
+      bd: '—',
+    },
+    demoUrl: 'https://generador-imagenes-ten.vercel.app/',
+    repoUrl: '',
+    notes: [
+      'Síntesis de imágenes vía API de Cloudflare.',
+      'Frontend en HTML/CSS y backend en Python.',
+      'Construido con enfoque vibe coding.',
+    ],
+  },
+  {
+    id: 'optimizador-imagenes',
+    title: 'Optimizador de Imágenes',
+    badge: 'Vibe Coding • Web',
+    image: '/optimizador.jpg',
+    description:
+      'Optimizador de imágenes orientado a reducir peso y adaptar resoluciones para carga rápida en sitios web, con vista previa y descarga directa.',
+    stack: {
+      front: 'HTML + React + Tailwindcss + JS',
+      back: '—',
+      bd: '—',
+    },
+    demoUrl: 'https://optimizadorr.pages.dev/',
+    repoUrl: '',
+    notes: [
+      'Optimización para web en cliente.',
+      'Desplegado en Cloudflare Pages.',
+      'Construido con enfoque vibe coding.',
+    ],
+  },
 ];
 
 // Filas de tecnologías: etiqueta + clases del chip (modo claro y oscuro)
@@ -272,17 +286,17 @@ export default function Proyectos() {
           </span>
 
           <p className="mt-3 max-w-xl text-sm leading-relaxed text-[#44607F] dark:text-zinc-400">
-            Proyectos web, interfaces interactivas, IA y blockchain construidos
-            con enfoque responsive, front-end, back-end, BD y código limpio.
+            Proyectos web, interfaces interactivas, IA, vibe coding y blockchain
+            construidos con enfoque responsive, front-end, back-end, BD y código limpio.
           </p>
         </div>
 
         <span className="inline-block rounded-md bg-[#FFEDD5] px-3 py-1 font-mono text-xs font-extrabold text-[#C2410C] dark:bg-transparent dark:px-0 dark:py-0 dark:text-zinc-400">
-          {String(PROYECTOS.length).padStart(2)} proyectos
+          {String(PROYECTOS.length).padStart(2, '0')} proyectos
         </span>
       </div>
 
-      {/* Grid responsive de 8 cards: 1 col en móvil, 2 en tablet, 4 en escritorio */}
+      {/* Grid responsive: 1 col en móvil, 2 en tablet, 4 en escritorio */}
       <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-4">
         {PROYECTOS.map((project, index) => (
           <article
@@ -356,7 +370,7 @@ export default function Proyectos() {
               </div>
             </div>
 
-            {/* Tecnologías (mismo formato que las credenciales) y enlaces */}
+            {/* Tecnologías y enlaces */}
             <div className="mt-6 p-5 pt-0">
               <div className="space-y-2.5 rounded-xl border border-[#C9D8EA] bg-[#F3F7FC] p-2.5 font-mono text-[11px] dark:border-zinc-800 dark:bg-[#25262b]">
                 {STACK_ROWS.map((row) => (

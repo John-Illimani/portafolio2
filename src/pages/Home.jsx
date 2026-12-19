@@ -99,7 +99,7 @@ export default function Home() {
       {/* Métricas inferiores */}
       <div className="mt-14 flex flex-wrap items-center gap-12 pt-6">
         <div className="flex items-center gap-4">
-          <span className="text-4xl font-light text-orange-600 dark:text-white">6+</span>
+          <span className="text-4xl font-light text-orange-600 dark:text-white">8+</span>
           <span className="text-[11px] uppercase leading-tight tracking-wider text-slate-600 dark:text-zinc-500">
             Proyectos
             <br />
