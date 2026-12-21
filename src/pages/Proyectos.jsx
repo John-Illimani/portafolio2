@@ -54,47 +54,7 @@ const PROYECTOS = [
       'Login con JWT y tokens.',
     ],
   },
-  {
-    id: 'calculadora-1',
-    title: 'Calculadora Web',
-    badge: 'Web App',
-    image: '/calculadora.jpg',
-    description:
-      'Aplicación de calculadora interactiva con interfaz limpia, operaciones matemáticas rápidas y diseño adaptable a distintos tamaños de pantalla.',
-    stack: {
-      front: 'React + Tailwindcss',
-    },
-    demoUrl: 'https://aveuno.github.io/calculadora1/',
-    repoUrl: 'https://github.com/aveuno/calculadora1',
-  },
-  {
-    id: 'village',
-    title: 'Village Landing',
-    badge: 'Web App',
-    image: '/village.jpg',
-    description:
-      'Página web con enfoque visual y diseño responsive, cuidando la composición, tipografía y presentación de secciones.',
-    stack: {
-      front: 'HTML / CSS / JS',
-      back: '—',
-      bd: '—',
-    },
-    demoUrl: 'https://aveuno.github.io/village/',
-    repoUrl: 'https://github.com/aveuno/village',
-  },
-  {
-    id: 'slaider',
-    title: 'Slider Interactivo',
-    badge: 'UI Component',
-    image: '/slaider.jpg',
-    description:
-      'Carrusel / slider interactivo para presentar contenido visual de forma dinámica y fluida en escritorio y móvil.',
-    stack: {
-      front: 'HTML / CSS / JS',
-    },
-    demoUrl: 'https://aveuno.github.io/slaider/',
-    repoUrl: 'https://github.com/aveuno/slaider',
-  },
+  
   {
     id: 'clips-5s',
     title: 'Generador de Clips 5s',
@@ -154,6 +114,47 @@ const PROYECTOS = [
       'Desplegado en Cloudflare Pages.',
       'Construido con enfoque vibe coding.',
     ],
+  },
+  {
+    id: 'calculadora-1',
+    title: 'Calculadora Web',
+    badge: 'Web App',
+    image: '/calculadora.jpg',
+    description:
+      'Aplicación de calculadora interactiva con interfaz limpia, operaciones matemáticas rápidas y diseño adaptable a distintos tamaños de pantalla.',
+    stack: {
+      front: 'React + Tailwindcss',
+    },
+    demoUrl: 'https://aveuno.github.io/calculadora1/',
+    repoUrl: 'https://github.com/aveuno/calculadora1',
+  },
+  {
+    id: 'village',
+    title: 'Village Landing',
+    badge: 'Web App',
+    image: '/village.jpg',
+    description:
+      'Página web con enfoque visual y diseño responsive, cuidando la composición, tipografía y presentación de secciones.',
+    stack: {
+      front: 'HTML / CSS / JS',
+      back: '—',
+      bd: '—',
+    },
+    demoUrl: 'https://aveuno.github.io/village/',
+    repoUrl: 'https://github.com/aveuno/village',
+  },
+  {
+    id: 'slaider',
+    title: 'Slider Interactivo',
+    badge: 'UI Component',
+    image: '/slaider.jpg',
+    description:
+      'Carrusel / slider interactivo para presentar contenido visual de forma dinámica y fluida en escritorio y móvil.',
+    stack: {
+      front: 'HTML / CSS / JS',
+    },
+    demoUrl: 'https://aveuno.github.io/slaider/',
+    repoUrl: 'https://github.com/aveuno/slaider',
   },
 ];
 
